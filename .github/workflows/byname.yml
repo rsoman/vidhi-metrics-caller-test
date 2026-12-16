@@ -1,0 +1,7 @@
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  call:
+    uses: rsoman/vidhi-metrics-ruleset-test/.github/workflows/declared.yml@main
+    secrets:
+      VIDHI_METRICS_KEY: ${{ secrets.VIDHI_METRICS_KEY }}
